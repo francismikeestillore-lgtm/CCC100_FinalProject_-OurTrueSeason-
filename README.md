@@ -1,6 +1,6 @@
 # CCC100_FinalProject_-OurTrueSeason-
 *  A symbolic digital keepsake scenery of a golden retriever and a pink cat—representing our friendship, walking side by side through every season, showing, like       "True Colors," that we shine together through every season.
-*  Project: "Our True Season"
+*  Project Title: "Our True Season"
 *  Members: Francis Mike B. Estillore & Eunice Peony N. Villareal
 *  Date: 12/18/2026
 *  Controls: SPACE = Next Season (Spring, Summer, Fall, Winter)
